@@ -1,0 +1,1 @@
+export { renderHomePage } from './home';
