@@ -16,7 +16,6 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY package.json bun.lock tsconfig.json ./
 COPY src ./src
 COPY README.md ./README.md
-COPY storage ./storage
 
 RUN mkdir -p /app/storage && chown -R bun:bun /app
 
