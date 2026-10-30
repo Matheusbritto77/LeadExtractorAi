@@ -33,3 +33,10 @@ storage/whatsapp
 
 # Finder (MacOS) folder config
 .DS_Store
+
+# Local credentials and generated dependencies
+.env.*
+!.env.example
+node_modules/
+vendor/
+*.log
